@@ -1,3 +1,3 @@
 # TODO list
- A simple app to track daily tasks to README.md
+ A simple app to track daily tasks
 
